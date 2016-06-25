@@ -1,7 +1,7 @@
 # DroidParticle Wiki
 
 ### Let's Demo First!
-![image](https://github.com/sunty2016/DroidParticle/image/1.gif)
+![image](https://github.com/sunty2016/DroidParticle/tree/master/image/1.gif)
 
 ### What is DroidParticle?
 DroidParcile is a particle system library for Android applications.<br/>
